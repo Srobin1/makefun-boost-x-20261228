@@ -1,7 +1,28 @@
-# Round notes — Boost X 28/12/2026
+# Notes for the 28 December 2026 round
 
-This round answers the four newest @makefunai posts instead of recycling older ones. The profile check on the morning of 29 December showed a fresh pair from overnight — a Judge SIM courtroom game and a neon arcade bounty — sitting above the LitPal audiobook app post and the story-series bounty from the day before. All four sit comfortably above the pool floor post named in the kit rules, none had been liked from @Antoniz68 yet, and none was used in the previous round, which had quoted the Deniz Sancar football game and the dungeon crawler bounty.
+This round opens under a changed risk picture. Yesterday's entry was
+disqualified on a new ground, repost trading with two or more other
+entrants, after standing twelfth the night before, and no goodwill
+payment followed. The interaction step that may feed that pattern is
+held while the account owner decides whether to drop it, keep it, or
+pause; posting and submission continue on the standing schedule.
+Round `boost-x-daily-20261228-2000` runs four hourly quotes from
+@Antoniz68 from 06:00 on 29 December and closes 03:00 on 30 December,
+Asia/Bangkok. The pool floor from the kit is post 2134386836470653401
+and all four originals sit above it, each opened and verified first.
 
-The writing angle differs per post on purpose. Judge SIM gets the odd-specific-idea angle: a courtroom simulator earning four figures is a story about niche taste, not scale. The neon arcade bounty is framed as an agent stress test, because controls and sprite readability are where generated games usually fall apart. LitPal is about listening friction: audiobook tools win when playback disappears. The story-series bounty closes on continuity, since keeping characters coherent across episodes is harder than one strong opening chapter.
+Two fresh pairs carry the day. Judge SIM leads, a courtroom simulator
+built with Claude Code already earning $1,116, proof odd specific
+game ideas find paying players fast. Its companion bounty asks for
+the best neon arcade game an agent can build, tight controls and a
+score loop judged in public. Then Zachary Chew's LitPal, an AI
+audiobook app built with Cursor at $9,900, shows reading tools still
+have room when listening feels effortless. The closer is a story
+series written with an agent, where the challenge shifts from one
+good chapter to keeping characters and pacing alive across episodes.
 
-Each quote carries make.fun, an @makefunai tag and that slot's own play code, fetched from the authenticated play-code endpoint in order. Posts go out hourly from 06:00 to 09:00 Bangkok time, each original is liked from the same account, and the manifest in POSTS.json grows as each post is verified live. Entry submission is planned as a main-session step after the fourth post, well before the 03:00 close on 30 December, so the transcript bundle can include the session that wrote this repository. The first quote went live at 06:08 Bangkok time after its play code was searched on X with no duplicate found, and the Judge SIM original was liked from the same account before this manifest was written.
+Every quote names make.fun, tags @makefunai, carries a play code from
+the authenticated API, and likes its original. These documents are
+written fresh in the main session after post one, and the entry goes
+in from that session once post four lands. The first quote is live;
+the remaining three follow on the hour.
