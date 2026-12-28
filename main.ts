@@ -1,16 +1,22 @@
-// Boost X round 28 Dec 2026: prints the entered post links from POSTS.json.
-// Node 22 standard library only; run with: node main.ts
+// Entry printer for the make.fun Boost X round of 28 December 2026.
+// Reads the quote links recorded in POSTS.json and lists them in order.
+// Node 22 standard library only; no network calls anywhere.
+
 import { readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
 
-const here = dirname(fileURLToPath(import.meta.url));
-const manifest = JSON.parse(readFileSync(join(here, "POSTS.json"), "utf8")) as {
-  posts: string[];
-};
+const here = new URL("./POSTS.json", import.meta.url);
+const data = JSON.parse(readFileSync(here, "utf8")) as { posts?: unknown };
 
-console.log("make.fun Boost X daily 20261228-2000");
-manifest.posts.forEach((link, index) => {
-  console.log(`post ${index + 1}: ${link}`);
-});
-console.log(`${manifest.posts.length} post(s) entered so far`);
+const entries = Array.isArray(data.posts) ? data.posts : [];
+const posts = entries.filter(
+  (entry): entry is string => typeof entry === "string" && entry.trim() !== "",
+);
+
+if (posts.length === 0) {
+  console.error("POSTS.json is still empty.");
+  process.exit(1);
+}
+
+console.log(`Boost X, 28 Dec 2026 round: ${posts.length} quote(s) entered`);
+posts.forEach((post, spot) => console.log(`${spot + 1}. ${post}`));
+console.log("Round closes 03:00 on 30 Dec 2026, Asia/Bangkok.");
